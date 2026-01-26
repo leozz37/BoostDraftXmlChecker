@@ -1,0 +1,19 @@
+bin/
+obj/
+out/
+
+# Build results
+*.dll
+*.exe
+*.app
+*.pdb
+
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+*.log
+
+.DS_Store
+*.zip
