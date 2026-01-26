@@ -55,4 +55,12 @@ dotnet run --project src/BoostDraftXmlChecker "<People><Design><Code>hello world
 
 ## Tests
 
-WIP
+To run the unit tests, do the following:
+
+```bash
+dotnet test
+```
+
+If everything goes well, you should see the succeed result like this:
+
+![Test Result](./docs/images/tests_result.png)
