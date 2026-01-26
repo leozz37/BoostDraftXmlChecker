@@ -1,5 +1,7 @@
 # BoostDraft XML Validator
 
+[![.NET](https://github.com/leozz37/BoostDraftXmlChecker/actions/workflows/dotnet.yml/badge.svg)](https://github.com/leozz37/BoostDraftXmlChecker/actions/workflows/dotnet.yml)
+
 This is a simple console application that validates XML-like strings according to a simplified set of rules. This project was created as part of a coding assignment.
 
 ## Content
