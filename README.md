@@ -1,4 +1,4 @@
-# BoostDraft XML Validator
+# Boost Draft XML Validator
 
 [![.NET](https://github.com/leozz37/BoostDraftXmlChecker/actions/workflows/dotnet.yml/badge.svg)](https://github.com/leozz37/BoostDraftXmlChecker/actions/workflows/dotnet.yml)
 
